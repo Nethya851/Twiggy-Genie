@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "AI-powered food ordering web app with PostgreSQL/Prisma schema, remote Streamable HTTP MCP server, dietary and allergen guardrails, prompt-injection defense, and automated evaluation across 40 official intents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
