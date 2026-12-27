@@ -249,7 +249,7 @@ export async function runGenieTurn(options: {
   maxToolRounds?: number;
 }): Promise<GenieTurnResult> {
   const startedAt = Date.now();
-  const maxRounds = options.maxToolRounds ?? 5;
+  const maxRounds = options.maxToolRounds ?? 8;
   const systemInstruction = buildSystemInstruction(options.user);
   const toolCalls: ToolCallTrace[] = [];
 
