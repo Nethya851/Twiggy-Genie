@@ -134,7 +134,7 @@ async function runGroqFallback(
 
   let inputChars = systemInstruction.length + promptText.length;
   let outputChars = 0;
-  const maxRounds = options.maxToolRounds ?? 5;
+  const maxRounds = options.maxToolRounds ?? 8;
 
   for (let round = 0; round < maxRounds; round++) {
     const response = await groq.chat.completions.create({
